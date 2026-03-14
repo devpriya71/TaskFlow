@@ -1,0 +1,21 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+appsettings.Development.json
+
+## Angular
+node_modules/
+dist/
+.angular/
+*.js.map
+
+## Docker
+.env
+
+## OS
+.DS_Store
+Thumbs.db
